@@ -4,7 +4,7 @@ description: "Write and review distinctive, opinionated content that stands out 
 license: MIT
 allowed-tools: web_search web_extract
 metadata:
-  version: 3.0.0
+  version: 3.0.1
   author: Adel Ben Yahia
   platforms: [linux, macos, windows]
   tags:
