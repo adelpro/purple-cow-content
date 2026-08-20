@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "purple-cow-content",
+  "version": "3.0.0",
+  "description": "Distinctive, opinionated content writing skill: writes and reviews content (blog, social, ad copy, scripts) that stands out instead of blending in, using the Purple Cow lens (Seth Godin + MrBeast framework).",
+  "author": {
+    "name": "Adel Ben Yahia"
+  },
+  "homepage": "https://github.com/adelpro/purple-cow-content",
+  "repository": "https://github.com/adelpro/purple-cow-content",
+  "license": "MIT",
+  "keywords": ["content", "writing", "copywriting", "marketing", "social-media", "viral", "strategy", "skill"]
+}

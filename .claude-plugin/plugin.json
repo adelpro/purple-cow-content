@@ -1,0 +1,9 @@
+{
+  "name": "purple-cow-content",
+  "description": "Distinctive, opinionated content writing skill (Purple Cow / Seth Godin + MrBeast framework).",
+  "version": "3.0.0",
+  "author": {
+    "name": "Adel Ben Yahia"
+  },
+  "license": "MIT"
+}

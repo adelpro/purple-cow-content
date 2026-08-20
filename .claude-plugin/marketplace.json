@@ -1,0 +1,16 @@
+{
+  "name": "adelpro-purple-cow-content",
+  "owner": {
+    "name": "Adel Ben Yahia"
+  },
+  "plugins": [
+    {
+      "name": "purple-cow-content",
+      "source": {
+        "source": "github",
+        "repo": "adelpro/purple-cow-content"
+      },
+      "description": "Distinctive, opinionated content writing skill (Purple Cow framework)."
+    }
+  ]
+}
